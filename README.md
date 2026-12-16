@@ -40,3 +40,8 @@ However, there are many things to do untill completing this project:
   - [ ] Amount total via nodes
   - [ ] Start mining
 
+## Pull request merging
+
+For routine changes within the requested scope, maintainers may merge a non-draft pull request without a separate approval round once they have checked its benefit and exact diff, completed the applicable tests and reviews, confirmed required checks pass, and resolved conflicts and outstanding findings. Recheck if the reviewed commit changes, and verify the merge on GitHub.
+
+This does not waive approval for deployments or publication, including those triggered by a merge, permission or visibility changes, destructive operations, or any other restricted action.
